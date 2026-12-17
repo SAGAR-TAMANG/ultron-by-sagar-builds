@@ -1,4 +1,27 @@
-# ULTRON Orb UI
+# Frameforge Video Studio
+
+A private, browser-based video player with playback, display, picture, and export controls. Video files are opened locally and are never uploaded to a server.
+
+## Getting started
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000).
+
+## Video studio
+
+- Choose a local video or drop it onto the player. Common browser-supported formats such as MP4 (H.264), WebM, and MOV are supported; exact playback depends on the browser and installed codecs.
+- Adjust playback position, volume, speed, fullscreen, display fit, brightness, contrast, color, warmth, bass, and treble.
+- Download the original file, or export adjusted picture and sound as a WebM recording in real time. The export can retain or reduce the source dimensions; it cannot increase resolution.
+
+Picture adjustments are browser filters, not AI restoration, upscaling, or animation enhancement. Export re-encodes the video as it plays, so it takes at least the video's running time, requires the tab to remain open, and may produce a larger file. Very long or high-resolution videos can use substantial browser memory. Export support depends on browser MediaRecorder and media-capture support.
+
+## ULTRON Orb
+
+The original interactive orb remains available at [http://localhost:3000/orb](http://localhost:3000/orb). It uses Three.js and MediaPipe hand tracking, and needs camera permission for gestures.
 
 An Iron Man–inspired holographic orb built with **Next.js**, **Three.js**, and **MediaPipe** hand tracking — control it with your bare hands through your webcam.
 
