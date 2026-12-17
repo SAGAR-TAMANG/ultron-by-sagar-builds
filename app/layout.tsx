@@ -2,8 +2,8 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ULTRON Orb UI",
-  description: "An Iron Man-inspired holographic orb built with Three.js and Next.js",
+  title: "Frameforge — Private Video Studio",
+  description: "A private browser-based video player with practical playback, picture adjustments, and local export.",
 };
 
 export const viewport: Viewport = {
